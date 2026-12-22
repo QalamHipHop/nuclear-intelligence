@@ -2,30 +2,30 @@
     "chain": [
         {
             "index": 0,
-            "timestamp": "2026-12-22T18:20:46.235666",
+            "timestamp": "2026-12-22T23:19:18.804432",
             "transactions": [
                 {
-                    "tx_id": "a67c745cd35a77fc3088bb12",
+                    "tx_id": "6baa19d355a28700b95368aa",
                     "sender": "genesis",
                     "recipient": "system_treasury",
                     "amount": 0.0,
-                    "timestamp": "2026-12-22T18:20:46.235629",
+                    "timestamp": "2026-12-22T23:19:18.804399",
                     "metadata": {
                         "note": "Nuclear Intelligence Genesis Block v1.0.0",
                         "version": "1.0.0",
-                        "timestamp": "2026-12-22T18:20:46.235623",
+                        "timestamp": "2026-12-22T23:19:18.804392",
                         "difficulty": 3,
                         "system": "Nuclear Intelligence Virtual Blockchain"
                     },
-                    "signature": "875be8d2297147f3b5c6089f5970686512ae4347cefe0260537673d9e932009ff44a904a44e724801d2560c991e95df8",
+                    "signature": "d8248903de68623f894d9555721d8abc22f2d086e31f02aa146a9fb9939f45aa5f1cec64d9ad81505a088c590892d088",
                     "nonce": 0,
                     "status": "confirmed"
                 }
             ],
-            "merkle_root": "370295886519569cc6ca44054835aede2a74050f719ce5edfa503a4592c2718f",
+            "merkle_root": "dda68b3d12ef7d95fe6c9240bf8e276105512d7bfacdf270bf418ad648de3614",
             "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
-            "nonce": 1033,
-            "hash": "00269dcd2e61c9bb7d55932431db917caccb1e0fd0be90984e79ade91868124a",
+            "nonce": 999,
+            "hash": "0a076af506712fd0ed7642deb330c9c8aaea378ec3000ff2d453c1ba5a2d821d",
             "difficulty": 1,
             "miner": "genesis",
             "reward": 1.0,
@@ -36,5 +36,5 @@
     "difficulty": 3,
     "nes_supply": 0.0,
     "total_transactions": 0,
-    "saved_at": "2026-12-22T18:20:46.240901"
+    "saved_at": "2026-12-22T23:19:18.809873"
 }
