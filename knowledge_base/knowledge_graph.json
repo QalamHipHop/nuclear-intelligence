@@ -11,9 +11,9 @@
                 "scientific_accuracy": 92.0,
                 "novelty_score": 78.0,
                 "usefulness_score": 85.0,
-                "created": "2026-12-30T10:56:59.140651"
+                "created": "2026-12-30T18:13:30.356204"
             },
-            "created": "2026-12-30T10:56:59.140656"
+            "created": "2026-12-30T18:13:30.356206"
         },
         "1d94037a7442ae1b": {
             "id": "1d94037a7442ae1b",
@@ -25,9 +25,9 @@
                 "scientific_accuracy": 94.0,
                 "novelty_score": 82.0,
                 "usefulness_score": 88.0,
-                "created": "2026-12-30T10:56:59.140661"
+                "created": "2026-12-30T18:13:30.356208"
             },
-            "created": "2026-12-30T10:56:59.140663"
+            "created": "2026-12-30T18:13:30.356208"
         }
     },
     "relationships": [],
